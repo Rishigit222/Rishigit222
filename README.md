@@ -12,7 +12,7 @@ I work on **AI reliability**. I build tools that trace answers back to source do
 
 Imagine an agent gets approval to send a report. The first attempt fails, someone revokes approval, and the agent retries. **Should the retry go through?** That's the kind of sequence I test in [Veylith](https://github.com/Rishigit222/Veylith).
 
-[Projects](#featured-projects) · [Merged contributions](#open-source) · [Tech stack](#tech-stack) · [Activity](#github-activity)
+[Projects](#featured-projects) · [Merged contributions](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Stats](#github-stats) · [Activity](#github-activity)
 
 ## Featured projects
 
@@ -44,6 +44,12 @@ A few of my merged pull requests
 | **AI & retrieval** | ![GraphRAG](https://img.shields.io/badge/GraphRAG-101D34?style=flat-square&logoColor=B9ABFF) ![Claim verification](https://img.shields.io/badge/Claim%20verification-101D34?style=flat-square&logoColor=B9ABFF) ![Speech recognition](https://img.shields.io/badge/Speech%20recognition-101D34?style=flat-square&logoColor=B9ABFF) | [Speech Translator](https://github.com/Rishigit222/speech-translator) |
 | **Authentication** | ![JWT](https://img.shields.io/badge/JWT-101D34?style=flat-square&logo=jsonwebtokens&logoColor=83D7FF) ![Role-based access](https://img.shields.io/badge/Role--based%20access-101D34?style=flat-square&logoColor=83D7FF) | [Velo](https://github.com/Rishigit222/Velo) |
 | **Testing & tooling** | ![pytest](https://img.shields.io/badge/pytest-101D34?style=flat-square&logo=pytest&logoColor=5EEAD4) ![Docker](https://img.shields.io/badge/Docker-101D34?style=flat-square&logo=docker&logoColor=5EEAD4) ![Git](https://img.shields.io/badge/Git-101D34?style=flat-square&logo=git&logoColor=5EEAD4) ![GitHub](https://img.shields.io/badge/GitHub-101D34?style=flat-square&logo=github&logoColor=5EEAD4) | [Veylith](https://github.com/Rishigit222/Veylith) |
+
+## GitHub stats
+
+![155 contributions, 25 merged public PRs, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
+
+<sub>Updated 2026-12-30 · Streaks and contributions cover the last year. Language shares use code bytes in my public non-fork repositories. Trophies highlight personal milestones.</sub>
 
 ## GitHub activity
 
