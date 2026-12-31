@@ -1,33 +1,41 @@
 ![Rishi Kumar Singh · AI reliability, agents and open source](./header.svg)
 
 <p align="center">
-  <a href="https://github.com/Rishigit222?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/Repositories-101d34?style=for-the-badge&logo=github&logoColor=60ffdf"></a>
-  <a href="https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&amp;type=pullrequests"><img alt="Merged pull requests" src="https://img.shields.io/badge/Merged%20PRs-101d34?style=for-the-badge&logo=git&logoColor=b7a2ff"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Rishigit222&style=for-the-badge&color=245373">
+  <a href="#open-to-aiml-internships"><img alt="Open to AI/ML internships" src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-54e6ce?style=for-the-badge&amp;labelColor=101d34"></a>
+  <a href="https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-214b79?style=for-the-badge"></a>
+  <a href="mailto:rishikumarsingh12cs@gmail.com"><img alt="Email Rishi" src="https://img.shields.io/badge/Email-44396d?style=for-the-badge"></a>
 </p>
 
-## Hey, I’m Rishi 👋
+## About me
 
-I work on **AI reliability**. I build tools that trace answers back to source documents and test how agents behave when permissions change mid-task.
+I'm **Rishi Kumar Singh**, a student at **Chandigarh University** in Lucknow. I build AI systems that help people check where an answer came from and whether an agent had permission to act.
 
-Imagine an agent gets approval to send a report. The first attempt fails, someone revokes approval, and the agent retries. **Should the retry go through?** That's the kind of sequence I test in [Veylith](https://github.com/Rishigit222/Veylith).
+One question behind [Veylith](https://github.com/Rishigit222/Veylith) is what happens when an agent retries a failed action after someone revokes approval. I built a verifier that checks the order of events to catch cases like this. In [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI), I tackle a related problem by matching claims to source documents and checking them again after a correction.
 
-[Projects](#featured-projects) · [Merged contributions](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
+I work mainly in **Python and TypeScript**. I also contribute to open-source projects, including LexCore, RegLLM and Jenkins.
+
+## Open to AI/ML internships
+
+I'm looking for an internship where I can build retrieval pipelines, evaluate model outputs or test AI agents. I'm especially interested in taking failures found during evaluation and turning them into tests that catch regressions.
+
+**Get in touch** · [Email me](mailto:rishikumarsingh12cs@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/)
+
+[Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
 
 ## Featured projects
 
-| Project | What you can try |
-| :--- | :--- |
-| [**Veylith**](https://github.com/Rishigit222/Veylith) · Python | Replay agent workflows to catch unsafe sequences involving retries, revoked approvals and out-of-order events. |
-| [**ProofLoop AI**](https://github.com/Rishigit222/Proof-Loop-AI) · Python | Check claims against source documents, review suggested corrections and trace each decision back to its evidence. |
-| [**Graph Sentinel**](https://github.com/Rishigit222/genei) · TypeScript | Follow relationships across a FalkorDB knowledge graph to investigate conflicting information. |
-| [**Pramaan**](https://github.com/Rishigit222/pramaan) · TypeScript | Investigate a simulated PM2.5 spike, compare possible causes and decide what to measure next. |
-| [**Velo**](https://github.com/Rishigit222/Velo) · TypeScript | Trace a returned product through its chain of custody and compare records of its condition. |
-| [**Speech Translator**](https://github.com/Rishigit222/speech-translator) · Python | Follow spoken input through transcription, translation and speech synthesis. |
+| Project | Focus | What I built |
+| :--- | :--- | :--- |
+| [**Veylith**](https://github.com/Rishigit222/Veylith) | Agent safety | A verifier that flags unsafe retries, revoked approvals and events that arrive out of order. |
+| [**ProofLoop AI**](https://github.com/Rishigit222/Proof-Loop-AI) | AI evaluation | A review workflow that highlights unsupported claims, suggests corrections and preserves the evidence for each decision. |
+| [**Graph Sentinel**](https://github.com/Rishigit222/genei) | GraphRAG | An investigation tool that follows links across a FalkorDB knowledge graph to uncover conflicting evidence. |
+| [**Pramaan**](https://github.com/Rishigit222/pramaan) | Decision support | A browser prototype for comparing possible causes of simulated air pollution spikes and choosing what to measure next. |
+| [**Speech Translator**](https://github.com/Rishigit222/speech-translator) | Speech processing | A pipeline that transcribes speech, translates the text and reads the translation aloud. |
+| [**Velo**](https://github.com/Rishigit222/Velo) | Traceability | A system for tracking product condition and custody from delivery through return. |
 
 ## Open source
 
-A few of my merged pull requests
+**Milestone reached — 21 merged PRs** · [View pull requests on GitHub](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&type=pullrequests)
 
 - **LexCore** · [Added support for importing sections from India Code](https://github.com/esploro-group/lexcore/pull/156) and [flagged future check dates in the stale document list](https://github.com/esploro-group/lexcore/pull/151).
 - **RegLLM** · [Added a local Regulus adapter for internal memos](https://github.com/esploro-group/regllm/pull/319).
@@ -47,7 +55,7 @@ A few of my merged pull requests
 
 ## GitHub stats
 
-![155 contributions, 21 merged PRs milestone, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
+![155 contributions, milestone of 21 merged PRs, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
 
 <sub>Updated 2026-12-30 · Streaks and contributions cover the last year. Language shares use code bytes in my public non-fork repositories. Trophies highlight personal milestones.</sub>
 
@@ -56,3 +64,5 @@ A few of my merged pull requests
 ![Public contribution snapshot from December 28, 2025 through December 30, 2026. 33 active days and a longest streak of 10 days.](./activity.svg)
 
 [Live contributions](https://github.com/Rishigit222#year-list-container) · [Explore my repositories →](https://github.com/Rishigit222?tab=repositories)
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Rishigit222&style=for-the-badge&color=245373">
