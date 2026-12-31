@@ -73,13 +73,15 @@ One small change I'm glad I made was in LexCore. A document with a check date in
 
 ## GitHub stats
 
-![155 contributions, milestone of 21 merged PRs, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
+![GitHub contributions, merged public pull requests, stars, streaks, languages and trophies](https://raw.githubusercontent.com/Rishigit222/Rishigit222/profile-cards/stats.svg)
 
-<sub>Updated 2026-12-30 · Streaks and contributions cover the last year. Language shares use code bytes in my public non-fork repositories. Trophies highlight personal milestones.</sub>
+[All merged public PRs](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) · [Open PRs](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Aopen+is%3Apublic&type=pullrequests) · [Hourly refresh](https://github.com/Rishigit222/Rishigit222/actions/workflows/cards.yml)
+
+<sub>Contributions and streaks cover the past year. Merged PRs count all public repositories. Language shares use code bytes in my public non-fork repositories.</sub>
 
 ## GitHub activity
 
-![Public contribution snapshot from December 28, 2025 through December 30, 2026. 33 active days and a longest streak of 10 days.](./activity.svg)
+![Rolling GitHub contribution calendar with active days and longest streak](https://raw.githubusercontent.com/Rishigit222/Rishigit222/profile-cards/activity.svg)
 
 [Live contributions](https://github.com/Rishigit222#year-list-container) · [Explore my repositories →](https://github.com/Rishigit222?tab=repositories)
 
