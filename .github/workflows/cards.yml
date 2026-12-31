@@ -1,0 +1,45 @@
+name: Refresh profile cards
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['render.py', '.github/workflows/cards.yml']
+permissions:
+  contents: write
+concurrency: profile-cards
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch GitHub history and render cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 render.py
+      - name: Publish only changed cards on a separate branch
+        run: |
+          set -eu
+          export GIT_INDEX_FILE="$RUNNER_TEMP/cards-index"
+          export GIT_AUTHOR_NAME="Rishi Kumar Singh"
+          export GIT_AUTHOR_EMAIL="223863337+Rishigit222@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
+          export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          for file in stats.svg activity.svg; do
+            blob=$(git hash-object -w "output/$file")
+            git update-index --add --cacheinfo "100644,$blob,$file"
+          done
+          tree=$(git write-tree)
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/profile-cards; then
+            git fetch --depth=1 origin refs/heads/profile-cards
+            if [ "$tree" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
+              echo "Cards are current"
+              exit 0
+            fi
+            parent=(-p FETCH_HEAD)
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Refresh public GitHub activity cards")
+          git push origin "$commit:refs/heads/profile-cards"
