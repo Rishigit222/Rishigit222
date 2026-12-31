@@ -6,19 +6,17 @@
   <a href="mailto:rishikumarsingh12cs@gmail.com"><img alt="Email Rishi" src="https://img.shields.io/badge/Email-44396d?style=for-the-badge"></a>
 </p>
 
-## Hey, I'm Rishi 👋
+## Hi, I'm Rishi 👋
 
-I'm a student at Chandigarh University in Lucknow. Most of what I build here is in Python or TypeScript.
+**I build tools that catch AI mistakes before they turn into actions.**
 
-When an AI answer comes with a citation, I usually have one more question. **Where in the document does it actually say that?** That's what I'm working on with [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI). You can check a claim against the original text, edit it, then see if the new version holds up.
+I'm a student at Chandigarh University in Lucknow. I work mostly in Python and TypeScript, and I keep coming back to two questions. Can I trust this answer? Should this agent be allowed to act?
 
-I've also been looking at what happens when an AI agent gets a second try. Say you approve an email, it fails to send, and you change your mind. Should the agent still retry? That's one of the cases I test in [Veylith](https://github.com/Rishigit222/Veylith).
+I built [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI) to check whether a source actually says what an AI claims it does. With [Veylith](https://github.com/Rishigit222/Veylith), I test the tricky moments between actions, like when an agent retries a task after you've withdrawn approval. Outside my own projects, I contribute to LexCore, RegLLM and Jenkins.
 
 ## Open to AI/ML internships
 
-I'd love to work with a team building search tools or AI agents. I'm particularly curious about how teams decide whether a change actually made their model better. I'd like to help write those tests and dig into the cases where the model still gets things wrong.
-
-If that sounds like your team, [email me](mailto:rishikumarsingh12cs@gmail.com) or [say hi on LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/).
+I'd love to join a team working on retrieval, model evaluation or agent safety. If you're figuring out why a model got something wrong and how to catch it next time, [I'd like to help](mailto:rishikumarsingh12cs@gmail.com).
 
 [Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
 
