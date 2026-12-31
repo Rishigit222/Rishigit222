@@ -6,36 +6,38 @@
   <a href="mailto:rishikumarsingh12cs@gmail.com"><img alt="Email Rishi" src="https://img.shields.io/badge/Email-44396d?style=for-the-badge"></a>
 </p>
 
-## About me
+## Hey, I'm Rishi 👋
 
-I'm **Rishi Kumar Singh**, a student at **Chandigarh University** in Lucknow. I build AI systems that help people check where an answer came from and whether an agent had permission to act.
+I'm a student at Chandigarh University in Lucknow. Most of what I build here is in Python or TypeScript.
 
-One question behind [Veylith](https://github.com/Rishigit222/Veylith) is what happens when an agent retries a failed action after someone revokes approval. I built a verifier that checks the order of events to catch cases like this. In [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI), I tackle a related problem by matching claims to source documents and checking them again after a correction.
+When an AI answer comes with a citation, I usually have one more question. **Where in the document does it actually say that?** That's what I'm working on with [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI). You can check a claim against the original text, edit it, then see if the new version holds up.
 
-I work mainly in **Python and TypeScript**. I also contribute to open-source projects, including LexCore, RegLLM and Jenkins.
+I've also been looking at what happens when an AI agent gets a second try. Say you approve an email, it fails to send, and you change your mind. Should the agent still retry? That's one of the cases I test in [Veylith](https://github.com/Rishigit222/Veylith).
 
 ## Open to AI/ML internships
 
-I'm looking for an internship where I can build retrieval pipelines, evaluate model outputs or test AI agents. I'm especially interested in taking failures found during evaluation and turning them into tests that catch regressions.
+I'd love to work with a team building search tools or AI agents. I'm particularly curious about how teams decide whether a change actually made their model better. I'd like to help write those tests and dig into the cases where the model still gets things wrong.
 
-**Get in touch** · [Email me](mailto:rishikumarsingh12cs@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/)
+If that sounds like your team, [email me](mailto:rishikumarsingh12cs@gmail.com) or [say hi on LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/).
 
 [Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
 
 ## Featured projects
 
-| Project | Focus | What I built |
+| Project | Focus | What you can do with it |
 | :--- | :--- | :--- |
-| [**Veylith**](https://github.com/Rishigit222/Veylith) | Agent safety | A verifier that flags unsafe retries, revoked approvals and events that arrive out of order. |
-| [**ProofLoop AI**](https://github.com/Rishigit222/Proof-Loop-AI) | AI evaluation | A review workflow that highlights unsupported claims, suggests corrections and preserves the evidence for each decision. |
-| [**Graph Sentinel**](https://github.com/Rishigit222/genei) | GraphRAG | An investigation tool that follows links across a FalkorDB knowledge graph to uncover conflicting evidence. |
-| [**Pramaan**](https://github.com/Rishigit222/pramaan) | Decision support | A browser prototype for comparing possible causes of simulated air pollution spikes and choosing what to measure next. |
-| [**Speech Translator**](https://github.com/Rishigit222/speech-translator) | Speech processing | A pipeline that transcribes speech, translates the text and reads the translation aloud. |
-| [**Velo**](https://github.com/Rishigit222/Velo) | Traceability | A system for tracking product condition and custody from delivery through return. |
+| [**Veylith**](https://github.com/Rishigit222/Veylith) | Agent safety | Replay a sequence of events and see when an agent should have stopped. |
+| [**ProofLoop AI**](https://github.com/Rishigit222/Proof-Loop-AI) | AI evaluation | Find claims a source contradicts, review suggested edits and check them again. |
+| [**Graph Sentinel**](https://github.com/Rishigit222/genei) | GraphRAG | Follow connections in a knowledge graph to find where two sources disagree. |
+| [**Pramaan**](https://github.com/Rishigit222/pramaan) | Decision support | Explore a simulated spike in air pollution and decide what to measure next. |
+| [**Speech Translator**](https://github.com/Rishigit222/speech-translator) | Speech processing | Speak in one language and hear the translation in another. |
+| [**Velo**](https://github.com/Rishigit222/Velo) | Traceability | Compare a product’s condition at delivery and return, and see who handled it along the way. |
 
 ## Open source
 
-**Milestone reached — 21 merged PRs** · [View pull requests on GitHub](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&type=pullrequests)
+**21 merged PRs** · [View pull requests on GitHub](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&type=pullrequests)
+
+One small change I'm glad I made was in LexCore. A document with a check date in the future can look up to date, so I added a flag to make those dates easier to spot.
 
 - **LexCore** · [Added support for importing sections from India Code](https://github.com/esploro-group/lexcore/pull/156) and [flagged future check dates in the stale document list](https://github.com/esploro-group/lexcore/pull/151).
 - **RegLLM** · [Added a local Regulus adapter for internal memos](https://github.com/esploro-group/regllm/pull/319).
