@@ -8,27 +8,40 @@
 
 ## About me
 
-**I build tools to catch the mistakes AI agents make between steps.** An agent can have permission to send a report, fail on the first try, then retry after someone has revoked approval. I built [Veylith](https://github.com/Rishigit222/Veylith) to catch cases like that by replaying the sequence of events. Its [local backend test run](https://github.com/Rishigit222/Veylith#readme) passed **37 tests**.
+**I build AI tools that check their own work.** My [Self-Healing RAG Engine](https://github.com/Rishigit222/S-r-h) checks whether retrieved documents answer the question and whether the citations support the response. Its documented test run passed **42 tests in 112 seconds**. With [Veylith](https://github.com/Rishigit222/Veylith), I work on a different kind of failure. If an agent retries an action after approval has been revoked, the order of events matters. I built a verifier that replays those events and points to the first invalid step.
 
-I also built [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI) to check AI-generated claims against source documents and [Graph Sentinel](https://github.com/Rishigit222/genei) to trace conflicting evidence across a knowledge graph. I work mostly in Python and TypeScript, with FastAPI for APIs, FalkorDB for graph retrieval and React for the interfaces. Outside my own projects, I've contributed to LexCore, RegLLM and Jenkins.
-
-I'm Rishi Kumar Singh, a student at Chandigarh University in Lucknow. I'm looking for an **AI/ML internship** where I can work on retrieval and model evaluation, and learn how teams turn failures they see in production into tests for the next release.
+I work mostly in Python and TypeScript, using FalkorDB for graph retrieval, FastAPI for backend services and React for the interfaces. I've also contributed to LexCore, RegLLM and Jenkins. I'm a student at Chandigarh University in Lucknow, and I'm looking for an **AI/ML internship** where I can learn how teams test retrieval systems and agents against the problems their users actually run into.
 
 ## Quick facts
 
 | | |
 | :--- | :--- |
-| **Focus** | Agent safety, model evaluation and GraphRAG |
+| **Focus** | Retrieval, AI evaluation and agent safety |
+| **Current projects** | [Self-Healing RAG Engine](https://github.com/Rishigit222/S-r-h) and [Veylith](https://github.com/Rishigit222/Veylith) |
 | **Open to** | AI/ML engineering internships |
-| **Open source** | [Milestone of 21 merged PRs](#open-source) |
 | **Reach me** | [Email](mailto:rishikumarsingh12cs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/) |
 
-[Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
+[By the numbers](#by-the-numbers) · [Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
+
+## By the numbers
+
+| Project | Result | Context |
+| :--- | :--- | :--- |
+| [Self-Healing RAG Engine](https://github.com/Rishigit222/S-r-h/blob/088f46f473ed04193d61fe1941c173996484831d/README.md) | **42 tests passed in 112 s** | The suite covers retrieval, guardrails and the API. |
+| [Veylith](https://github.com/Rishigit222/Veylith/blob/4cad86977b396a9e932a2ae989a5bfeb7a21edbc/docs/test-report.md) | **37 tests passed** | Local backend tests for agent workflows, including approval and event ordering. |
+| [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI/blob/e28b9a242c355def6cbf53f143239b72e7bbf26f/README.md) | **19 tests passed** | The local engine and API test run also reported 63 warnings. |
+| [Graph Sentinel](https://github.com/Rishigit222/genei/blob/1845089ced2524157c19211ce9049e1ba3286865/docs/phase_7_8_verification.md) | **10 tests passed in 12.91 s** | Backend verification during phases 7 and 8. |
+| [Velo](https://github.com/Rishigit222/Velo/blob/48abd963abc9ae6af9ee1393ca29bd9939fa7637/docs/live_test_results.json) | **32 passed, 2 partial** | Of 34 HTTP checks, running AI verification and fetching its results were partial. |
+| [Pramaan](https://github.com/Rishigit222/pramaan/blob/a64f587845ffa00e42157f02d61bd994c14fd953/README.md) | **3 synthetic cases** | The prototype rated a local plume as a consistent association and flagged a faulty sensor case as unassessable. |
+| [Open source](#open-source) | **21 merged PRs** | A personal milestone, with selected contributions below. |
+
+<sub>Each project links to its recorded results. Test counts describe individual runs. They don’t measure model accuracy or production performance.</sub>
 
 ## Featured projects
 
 | Project | Focus | What you can do with it |
 | :--- | :--- | :--- |
+| [**Self-Healing RAG Engine**](https://github.com/Rishigit222/S-r-h) | Retrieval | Trace a query from the retrieved passages to the citations in the final answer. |
 | [**Veylith**](https://github.com/Rishigit222/Veylith) | Agent safety | Replay a sequence of events and see when an agent should have stopped. |
 | [**ProofLoop AI**](https://github.com/Rishigit222/Proof-Loop-AI) | AI evaluation | Find claims a source contradicts, review suggested edits and check them again. |
 | [**Graph Sentinel**](https://github.com/Rishigit222/genei) | GraphRAG | Follow connections in a knowledge graph to find where two sources disagree. |
@@ -38,7 +51,7 @@ I'm Rishi Kumar Singh, a student at Chandigarh University in Lucknow. I'm lookin
 
 ## Open source
 
-**21 merged PRs** · [View pull requests on GitHub](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&type=pullrequests)
+[View merged pull requests on GitHub](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged&type=pullrequests)
 
 One small change I'm glad I made was in LexCore. A document with a check date in the future can look up to date, so I added a flag to make those dates easier to spot.
 
