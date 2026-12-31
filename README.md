@@ -1,22 +1,27 @@
 ![Rishi Kumar Singh · AI reliability, agents and open source](./header.svg)
 
 <p align="center">
-  <a href="#open-to-aiml-internships"><img alt="Open to AI/ML internships" src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-54e6ce?style=for-the-badge&amp;labelColor=101d34"></a>
+  <a href="#quick-facts"><img alt="Open to AI/ML internships" src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-54e6ce?style=for-the-badge&amp;labelColor=101d34"></a>
   <a href="https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-214b79?style=for-the-badge"></a>
   <a href="mailto:rishikumarsingh12cs@gmail.com"><img alt="Email Rishi" src="https://img.shields.io/badge/Email-44396d?style=for-the-badge"></a>
 </p>
 
-## Hi, I'm Rishi 👋
+## About me
 
-**I build tools that catch AI mistakes before they turn into actions.**
+**I build tools to catch the mistakes AI agents make between steps.** An agent can have permission to send a report, fail on the first try, then retry after someone has revoked approval. I built [Veylith](https://github.com/Rishigit222/Veylith) to catch cases like that by replaying the sequence of events. Its [local backend test run](https://github.com/Rishigit222/Veylith#readme) passed **37 tests**.
 
-I'm a student at Chandigarh University in Lucknow. I work mostly in Python and TypeScript, and I keep coming back to two questions. Can I trust this answer? Should this agent be allowed to act?
+I also built [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI) to check AI-generated claims against source documents and [Graph Sentinel](https://github.com/Rishigit222/genei) to trace conflicting evidence across a knowledge graph. I work mostly in Python and TypeScript, with FastAPI for APIs, FalkorDB for graph retrieval and React for the interfaces. Outside my own projects, I've contributed to LexCore, RegLLM and Jenkins.
 
-I built [ProofLoop AI](https://github.com/Rishigit222/Proof-Loop-AI) to check whether a source actually says what an AI claims it does. With [Veylith](https://github.com/Rishigit222/Veylith), I test the tricky moments between actions, like when an agent retries a task after you've withdrawn approval. Outside my own projects, I contribute to LexCore, RegLLM and Jenkins.
+I'm Rishi Kumar Singh, a student at Chandigarh University in Lucknow. I'm looking for an **AI/ML internship** where I can work on retrieval and model evaluation, and learn how teams turn failures they see in production into tests for the next release.
 
-## Open to AI/ML internships
+## Quick facts
 
-I'd love to join a team working on retrieval, model evaluation or agent safety. If you're figuring out why a model got something wrong and how to catch it next time, [I'd like to help](mailto:rishikumarsingh12cs@gmail.com).
+| | |
+| :--- | :--- |
+| **Focus** | Agent safety, model evaluation and GraphRAG |
+| **Open to** | AI/ML engineering internships |
+| **Open source** | [Milestone of 21 merged PRs](#open-source) |
+| **Reach me** | [Email](mailto:rishikumarsingh12cs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rishi-kumar-singh-33a44936a/) |
 
 [Projects](#featured-projects) · [Open source](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
 
