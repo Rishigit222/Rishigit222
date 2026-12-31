@@ -33,7 +33,7 @@ I work mostly in Python and TypeScript, using FalkorDB for graph retrieval, Fast
 | [Graph Sentinel](https://github.com/Rishigit222/genei/blob/1845089ced2524157c19211ce9049e1ba3286865/docs/phase_7_8_verification.md) | **10 tests passed in 12.91 s** | Backend verification during phases 7 and 8. |
 | [Velo](https://github.com/Rishigit222/Velo/blob/48abd963abc9ae6af9ee1393ca29bd9939fa7637/docs/live_test_results.json) | **32 passed, 2 partial** | Of 34 HTTP checks, running AI verification and fetching its results were partial. |
 | [Pramaan](https://github.com/Rishigit222/pramaan/blob/a64f587845ffa00e42157f02d61bd994c14fd953/README.md) | **3 synthetic cases** | The prototype rated a local plume as a consistent association and flagged a faulty sensor case as unassessable. |
-| [Open source](#open-source) | **21 merged PRs** | A personal milestone, with selected contributions below. |
+| [Open source](#open-source) | [![Merged public PRs](https://raw.githubusercontent.com/Rishigit222/Rishigit222/profile-cards/merged.svg)](https://github.com/search?q=author%3ARishigit222+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) | All public repositories · Updated hourly. |
 
 <sub>Each project links to its recorded results. Test counts describe individual runs. They don’t measure model accuracy or production performance.</sub>
 
