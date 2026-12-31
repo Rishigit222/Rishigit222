@@ -12,7 +12,7 @@ I work on **AI reliability**. I build tools that trace answers back to source do
 
 Imagine an agent gets approval to send a report. The first attempt fails, someone revokes approval, and the agent retries. **Should the retry go through?** That's the kind of sequence I test in [Veylith](https://github.com/Rishigit222/Veylith).
 
-[Projects](#featured-projects) · [Merged contributions](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Stats](#github-stats) · [Activity](#github-activity)
+[Projects](#featured-projects) · [Merged contributions](#open-source) · [Tech stack](#tech-stack) · [Stats](#github-stats) · [Activity](#github-activity)
 
 ## Featured projects
 
@@ -47,7 +47,7 @@ A few of my merged pull requests
 
 ## GitHub stats
 
-![155 contributions, 25 merged public PRs, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
+![155 contributions, 21 merged PRs milestone, 11 stars. Current streak 10 days, best 10 days. Python 44.4%, TypeScript 36.1%, CSS 7.7%, JavaScript 6.2%, HTML 4.8%, Other 0.9%.](./stats.svg)
 
 <sub>Updated 2026-12-30 · Streaks and contributions cover the last year. Language shares use code bytes in my public non-fork repositories. Trophies highlight personal milestones.</sub>
 
