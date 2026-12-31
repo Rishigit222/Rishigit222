@@ -27,7 +27,7 @@ jobs:
           export GIT_AUTHOR_EMAIL="223863337+Rishigit222@users.noreply.github.com"
           export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
           export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
-          for file in stats.svg activity.svg; do
+          for file in stats.svg activity.svg merged.svg; do
             blob=$(git hash-object -w "output/$file")
             git update-index --add --cacheinfo "100644,$blob,$file"
           done

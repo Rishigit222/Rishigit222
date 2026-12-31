@@ -102,3 +102,12 @@ for i in reversed(range(8)):
 s+='</svg>'
 ET.fromstring(s)
 (out/'activity.svg').write_text(s,encoding='utf8')
+
+# Use the same API result for the README table and the trophy.
+badge = f"""<svg xmlns="http://www.w3.org/2000/svg" width="145" height="26" viewBox="0 0 145 26">
+<title>{merged} merged PRs</title>
+<rect width="145" height="26" rx="6" fill="#101d34"/>
+<text x="72.5" y="18" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#5ef5da">{merged} merged PRs</text>
+</svg>"""
+ET.fromstring(badge)
+(out/'merged.svg').write_text(badge, encoding='utf8')
